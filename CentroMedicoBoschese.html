@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C.M.B. - Prenotazione Visite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Centro Medico Boschese - Portale Paziente</h1>
+            <p>Inserisci i dati per prenotare la tua visita specialistica.</p>
+        </header>
+
+        <main>
+            <div class="form-group">
+                <label for="paziente">Nome e Cognome Paziente:</label>
+                <input type="text" id="paziente" placeholder="Es: Mario Rossi" required>
+            </div>
+
+            <div class="form-group">
+                <label for="data">Data di nascita</label>
+                <input type="date" id="nascita"required>
+            </div>
+
+            <div class="form-group">
+                <label for="data">Data della Visita:</label>
+                <input type="date" id="data" required>
+            </div>
+
+            <div class="form-group">
+                <label for="specialistica">Branca Specialistica:</label>
+                <select id="specialistica">
+                    <option value="Cardiologia"> Cardiologia</option>
+                    <option value="Ortopedia"> Ortopedia</option>
+                    <option value="Dermatologia"> Dermatologia</option>
+                    <option value="Pediatria"> Pediatria</option>
+                </select>
+            </div>
+
+           <div class=form-group">
+            <label for="Medici disponibili"> Medici disponibili</label> 
+            <select id="dottore">
+                <option value=Dott.GL:> Dr. Giuseppe Longobardi: Cardiologo</option>
+                <option value="Dott.ssa NM"> Dr.ssa Nicoletta Michetti: Ortopedico </option>
+                <option value="Dott.LG"> Dr. Leonardo Gatti: Dermatologo</option>
+                <option value="Dott.ssa MLC"> Dr.ssa Maria Luisa Casesi: Pediatra</option>
+            </select>
+           </div> 
+
+            <button onclick="inviaPrenotazione()" class="btn-prenota">Conferma Prenotazione</button>
+            
+            <div id="messaggioRisposta" class="hidden alert"></div>
+        </main>
+
+        <footer>
+            <p> PROJECT WORK C.M.B</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
